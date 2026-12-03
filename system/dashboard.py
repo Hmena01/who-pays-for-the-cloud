@@ -202,12 +202,19 @@ def evidence(s):
                        ("Mixed markets" if v["id"] == "RECO" else "No estimate") if v["bill"] is None else signed(v["bill"], True)] for v in zs], numeric=(2, 3, 4, 5),
                      active=next(i for i, v in enumerate(zs) if v["id"] == z["id"]))
     elif tab == "prices":
-        body = table(["Delivery year", "Actual ($/MW-day)", "Simulated ($/MW-day)", "Actual price area", "Report and locator"],
-                     [[y, usd(z["prices"][y]["actual"]["value"]), usd(z["prices"][y]["scenario"]["value"]) if "scenario" in z["prices"][y] else "No published case",
-                       z["prices"][y]["actual"]["area"], html.Span([link(z["prices"][y]["actual"]["source"], "Report"), f" ({z['prices'][y]['actual']['where']})"])] for y in YEARS], numeric=(1, 2))
+        rows = []
+        for area, name in F.AREAS.items():
+            prices = F.area_prices(DATA, area)
+            holder = next(zone for zone in ZONES.values() if (zone["id"] == area) or (area == "RTO" and zone["id"] not in F.AREAS))
+            for y in YEARS:
+                cell = holder["prices"][y]["actual"]
+                rows.append([name, y, usd(prices[y]["actual"]), usd(prices[y]["scenario"]) if "scenario" in prices[y] else "No published case",
+                             html.Span([link(cell["source"], "Report"), f" ({cell['where']})"])])
+        body = table(["Price area", "Delivery year", "Actual ($/MW-day)", "Simulated ($/MW-day)", "Report and locator"], rows, numeric=(2, 3))
     elif tab == "history":
-        body = table(["Zone", "July", "Reported peak (MW)", "Source cell"], [[z["name"], k["year"], f"{k['mw']:,.3f}", link("peaks", k["where"])] for k in z["history"]], numeric=(2,)) \
-            if z["history"] else html.P("PJM’s workbook has no July readings for this zone.", className="note")
+        with_history = sorted((zone for zone in ZONES.values() if zone["history"]), key=lambda zone: zone["name"])
+        body = table(["Zone", "July", "Reported peak (MW)", "Source cell"],
+                     [[zone["name"], k["year"], f"{k['mw']:,.3f}", link("peaks", k["where"])] for zone in with_history for k in zone["history"]], numeric=(2,))
     elif tab in ("bills", "bills2025"):
         rows = DATA["bills"] if tab == "bills" else DATA["billHistory"]
         body = table(["Utility", "Zone match", "Monthly kWh", "Before ($)", "After ($)", "Change ($)", "Source"],
@@ -218,7 +225,7 @@ def evidence(s):
                      [[r["delivery_year"], usd(r["price_usd_per_ucap_mw_day"]), html.Span([link(r["source_id"], "Report"), f" ({r['source_locator']})"])] for r in DATA["regional"]], numeric=(1,))
     else:
         body = table(["Publication", "Where to find the record"], [[link(v["source_id"], v["title"]), v["locator"]] for v in DATA["sources"].values()])
-    scope = f" for {z['name']}" if tab in ("prices", "history") else ""
+    scope = {"prices": " for the four price areas. The other 18 zones clear at the PJM region price", "history": " for the four zones that PJM reports"}.get(tab, "")
     return html.Section(className="panel sheet", key="evidence", children=[
         html.H2("The records behind each chart"),
         html.P(f"{SHEETS[tab]}{scope}. Each row links to its source. The download is the full source table.", className="caption"),

@@ -263,11 +263,14 @@ def zone_map(data, zone):
         place = {"right": dict(xanchor="left", xshift=gap), "left": dict(xanchor="right", xshift=-gap), "above": dict(xanchor="center", yshift=gap + 8), "below": dict(xanchor="center", yshift=-gap - 8)}[side]
         fig.add_annotation(x=at[z["id"]][0], y=at[z["id"]][1], text=text, showarrow=False, font=dict(size=15 if tone == T.INK else 13, color=tone, weight=weight), **place)
     hover, spots, ids = [], [], []
+    first, second = OPENING
     for z in zones:
-        g = "No paired July reading" if z["growth"] is None else f"July peak change: {signed(z['growth'])} MW"
-        b = ("Bill estimate blends two markets" if z["id"] == "RECO" else "No bill estimate") if z["bill"] is None else f"June 2026 bill change: {signed(z['bill'], True)}"
+        change = z["prices"][second]["actual"]["value"] - z["prices"][first]["actual"]["value"]
+        g = "July peak change: not reported by PJM" if z["growth"] is None else f"July peak change: {signed(z['growth'])} MW"
+        p = f"Capacity price change: {signed(change, True)} per MW-day"
+        b = ("Bill estimate: blends two markets, no zone match" if z["id"] == "RECO" else "Bill estimate: New Jersey utilities only") if z["bill"] is None else f"June 2026 bill change: {signed(z['bill'], True)}"
         for spot in [at[z["id"]]] + ([(rows[z["id"]][0] + 0.9, rows[z["id"]][1])] if z["id"] in rows else []):
-            hover.append(f"<b>{z['name']}</b><br>{g}<br>{b}<br>Mark placed on {z['city']}, {z['cityState']}")
+            hover.append(f"<b>{z['name']} ({z['id']})</b><br>{g}<br>{p}<br>{b}<br>Mark placed on {z['city']}, {z['cityState']}")
             spots.append(spot)
             ids.append([z["id"], round(2 * radius(z) + 14)])  # zone ID, and the diameter of the ring drawn while the pointer is over the zone
     fig.add_trace(go.Scatter(x=[s[0] for s in spots], y=[s[1] for s in spots], mode="markers", name="zones",
@@ -283,7 +286,7 @@ def zone_map(data, zone):
     _label(fig, kx, project(0, 34.05)[1], "●  no July reading reported", size=13, color=T.MUTED, anchor="left", weight=400)
     fig.update_xaxes(range=[x0, x1], visible=False, constrain="range")  # the window can widen to fill the panel and never narrows
     fig.update_yaxes(range=[y0, y1], visible=False, scaleanchor="x", scaleratio=1, constrain="range")
-    fig.update_layout(transition=dict(duration=300, easing="cubic-in-out"))
+    fig.update_layout(transition=dict(duration=300, easing="cubic-in-out"), hoverdistance=95)  # a label is within reach of its mark, so the label also shows the tooltip and selects the zone
     return fig
 
 
