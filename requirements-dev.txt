@@ -1,0 +1,5 @@
+# Browser checks and evidence images. Install a Chromium browser with: python -m playwright install chromium
+-r requirements.txt
+playwright==1.63.0
+numpy==2.5.3
+Pillow==13.0.0

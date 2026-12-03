@@ -1,0 +1,5 @@
+utility_id,utility_name,zone_id,effective_date,usage_kwh,before_usd,after_usd,change_usd,geography_status,source_id,source_locator,territory_source_id
+ACE,Atlantic City Electric,AECO,2026-06-01,650,201.54,201.76,0.22,matched utility example,njbpu,"Monthly Impact table, ACE",accuracy
+JCP&L,Jersey Central Power & Light,JCPL,2026-06-01,650,135.24,137.47,2.23,matched utility example,njbpu,"Monthly Impact table, JCP&L",accuracy
+PSE&G,Public Service Electric & Gas,PSEG,2026-06-01,650,183.46,180.23,-3.23,matched utility example,njbpu,"Monthly Impact table, PSE&G",accuracy
+RECO,Rockland Electric,,2026-06-01,650,170.10,168.93,-1.17,excluded from map: blended markets,njbpu,"Monthly Impact table, RECO",rockland

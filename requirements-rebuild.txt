@@ -1,0 +1,6 @@
+# Required only to rebuild the five CSVs. Install Poppler pdftotext separately.
+lxml==6.1.1
+openpyxl==3.1.5
+# State outlines for the map (U.S. Census Bureau boundary file).
+plotly-geo==1.0.0
+pyshp

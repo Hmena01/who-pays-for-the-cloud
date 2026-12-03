@@ -1,0 +1,22 @@
+zone_id,anchor_city,anchor_state,anchor_lat,anchor_lon
+COMED,Chicago,IL,41.88,-87.63
+AEP,Columbus,OH,39.96,-83.00
+DAY,Dayton,OH,39.76,-84.19
+DEOK,Cincinnati,OH,39.14,-84.51
+EKPC,Winchester,KY,37.99,-84.18
+OVEC,Piketon,OH,39.07,-83.01
+ATSI,Akron,OH,41.08,-81.52
+DUQ,Pittsburgh,PA,40.44,-80.00
+APS,Morgantown,WV,39.63,-79.96
+PENELEC,Altoona,PA,40.52,-78.39
+METED,Reading,PA,40.34,-75.93
+PPL,Scranton,PA,41.41,-75.66
+PECO,Philadelphia,PA,39.95,-75.17
+PSEG,Newark,NJ,40.74,-74.17
+JCPL,Toms River,NJ,39.95,-74.20
+RECO,Mahwah,NJ,41.09,-74.15
+AECO,Atlantic City,NJ,39.36,-74.44
+BGE,Baltimore,MD,39.29,-76.61
+PEPCO,Washington,DC,38.91,-77.04
+DPL,Salisbury,MD,38.37,-75.60
+DOM,Richmond,VA,37.54,-77.44

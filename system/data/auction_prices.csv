@@ -1,0 +1,148 @@
+zone_id,delivery_year,delivery_start,delivery_end_exclusive,report_date,scenario,price_usd_per_ucap_mw_day,source_price_area,mapping_basis,source_id,source_locator
+COMED,2025/26,2025-06-01,2026-06-01,2024-07-30,auction_result,269.92,COMED,named price area,auction25,PDF p. 9
+ATSI,2025/26,2025-06-01,2026-06-01,2024-07-30,auction_result,269.92,ATSI,named price area,auction25,PDF p. 9
+PENELEC,2025/26,2025-06-01,2026-06-01,2024-07-30,auction_result,269.92,RTO,published regional benchmark,auction25,PDF p. 9
+PPL,2025/26,2025-06-01,2026-06-01,2024-07-30,auction_result,269.92,PPL,named price area,auction25,PDF p. 9
+RECO,2025/26,2025-06-01,2026-06-01,2024-07-30,auction_result,269.92,RTO,published regional benchmark,auction25,PDF p. 9
+DAY,2025/26,2025-06-01,2026-06-01,2024-07-30,auction_result,269.92,DAY,named price area,auction25,PDF p. 9
+AEP,2025/26,2025-06-01,2026-06-01,2024-07-30,auction_result,269.92,RTO,published regional benchmark,auction25,PDF p. 9
+DUQ,2025/26,2025-06-01,2026-06-01,2024-07-30,auction_result,269.92,RTO,published regional benchmark,auction25,PDF p. 9
+METED,2025/26,2025-06-01,2026-06-01,2024-07-30,auction_result,269.92,RTO,published regional benchmark,auction25,PDF p. 9
+PECO,2025/26,2025-06-01,2026-06-01,2024-07-30,auction_result,269.92,RTO,published regional benchmark,auction25,PDF p. 9
+PSEG,2025/26,2025-06-01,2026-06-01,2024-07-30,auction_result,269.92,PSEG,named price area,auction25,PDF p. 9
+JCPL,2025/26,2025-06-01,2026-06-01,2024-07-30,auction_result,269.92,RTO,published regional benchmark,auction25,PDF p. 9
+DEOK,2025/26,2025-06-01,2026-06-01,2024-07-30,auction_result,269.92,DEOK,named price area,auction25,PDF p. 9
+OVEC,2025/26,2025-06-01,2026-06-01,2024-07-30,auction_result,269.92,RTO,published regional benchmark,auction25,PDF p. 9
+APS,2025/26,2025-06-01,2026-06-01,2024-07-30,auction_result,269.92,RTO,published regional benchmark,auction25,PDF p. 9
+BGE,2025/26,2025-06-01,2026-06-01,2024-07-30,auction_result,466.35,BGE,named price area,auction25,PDF p. 9
+AECO,2025/26,2025-06-01,2026-06-01,2024-07-30,auction_result,269.92,RTO,published regional benchmark,auction25,PDF p. 9
+EKPC,2025/26,2025-06-01,2026-06-01,2024-07-30,auction_result,269.92,RTO,published regional benchmark,auction25,PDF p. 9
+DOM,2025/26,2025-06-01,2026-06-01,2024-07-30,auction_result,444.26,DOM,named price area,auction25,PDF p. 9
+PEPCO,2025/26,2025-06-01,2026-06-01,2024-07-30,auction_result,269.92,PEPCO,named price area,auction25,PDF p. 9
+DPL,2025/26,2025-06-01,2026-06-01,2024-07-30,auction_result,269.92,RTO,published regional benchmark,auction25,PDF p. 9
+COMED,2026/27,2026-06-01,2027-06-01,2025-07-22,auction_result,329.17,COMED,named price area,auction26,PDF p. 9
+ATSI,2026/27,2026-06-01,2027-06-01,2025-07-22,auction_result,329.17,ATSI,named price area,auction26,PDF p. 9
+PENELEC,2026/27,2026-06-01,2027-06-01,2025-07-22,auction_result,329.17,RTO,published regional benchmark,auction26,PDF p. 9
+PPL,2026/27,2026-06-01,2027-06-01,2025-07-22,auction_result,329.17,PPL,named price area,auction26,PDF p. 9
+RECO,2026/27,2026-06-01,2027-06-01,2025-07-22,auction_result,329.17,RTO,published regional benchmark,auction26,PDF p. 9
+DAY,2026/27,2026-06-01,2027-06-01,2025-07-22,auction_result,329.17,DAY,named price area,auction26,PDF p. 9
+AEP,2026/27,2026-06-01,2027-06-01,2025-07-22,auction_result,329.17,RTO,published regional benchmark,auction26,PDF p. 9
+DUQ,2026/27,2026-06-01,2027-06-01,2025-07-22,auction_result,329.17,RTO,published regional benchmark,auction26,PDF p. 9
+METED,2026/27,2026-06-01,2027-06-01,2025-07-22,auction_result,329.17,RTO,published regional benchmark,auction26,PDF p. 9
+PECO,2026/27,2026-06-01,2027-06-01,2025-07-22,auction_result,329.17,RTO,published regional benchmark,auction26,PDF p. 9
+PSEG,2026/27,2026-06-01,2027-06-01,2025-07-22,auction_result,329.17,PSEG,named price area,auction26,PDF p. 9
+JCPL,2026/27,2026-06-01,2027-06-01,2025-07-22,auction_result,329.17,JCPL,named price area,auction26,PDF p. 9
+DEOK,2026/27,2026-06-01,2027-06-01,2025-07-22,auction_result,329.17,DEOK,named price area,auction26,PDF p. 9
+OVEC,2026/27,2026-06-01,2027-06-01,2025-07-22,auction_result,329.17,RTO,published regional benchmark,auction26,PDF p. 9
+APS,2026/27,2026-06-01,2027-06-01,2025-07-22,auction_result,329.17,RTO,published regional benchmark,auction26,PDF p. 9
+BGE,2026/27,2026-06-01,2027-06-01,2025-07-22,auction_result,329.17,BGE,named price area,auction26,PDF p. 9
+AECO,2026/27,2026-06-01,2027-06-01,2025-07-22,auction_result,329.17,RTO,published regional benchmark,auction26,PDF p. 9
+EKPC,2026/27,2026-06-01,2027-06-01,2025-07-22,auction_result,329.17,RTO,published regional benchmark,auction26,PDF p. 9
+DOM,2026/27,2026-06-01,2027-06-01,2025-07-22,auction_result,329.17,DOM,named price area,auction26,PDF p. 9
+PEPCO,2026/27,2026-06-01,2027-06-01,2025-07-22,auction_result,329.17,PEPCO,named price area,auction26,PDF p. 9
+DPL,2026/27,2026-06-01,2027-06-01,2025-07-22,auction_result,329.17,RTO,published regional benchmark,auction26,PDF p. 9
+COMED,2026/27,2026-06-01,2027-06-01,2025-07-22,simulation_no_cap_or_floor,388.57,COMED,named price area,auction26,"PDF p. 20, final column"
+ATSI,2026/27,2026-06-01,2027-06-01,2025-07-22,simulation_no_cap_or_floor,388.57,ATSI,named price area,auction26,"PDF p. 20, final column"
+PENELEC,2026/27,2026-06-01,2027-06-01,2025-07-22,simulation_no_cap_or_floor,388.57,RTO,published regional benchmark,auction26,"PDF p. 20, final column"
+PPL,2026/27,2026-06-01,2027-06-01,2025-07-22,simulation_no_cap_or_floor,388.57,PPL,named price area,auction26,"PDF p. 20, final column"
+RECO,2026/27,2026-06-01,2027-06-01,2025-07-22,simulation_no_cap_or_floor,388.57,RTO,published regional benchmark,auction26,"PDF p. 20, final column"
+DAY,2026/27,2026-06-01,2027-06-01,2025-07-22,simulation_no_cap_or_floor,388.57,DAY,named price area,auction26,"PDF p. 20, final column"
+AEP,2026/27,2026-06-01,2027-06-01,2025-07-22,simulation_no_cap_or_floor,388.57,RTO,published regional benchmark,auction26,"PDF p. 20, final column"
+DUQ,2026/27,2026-06-01,2027-06-01,2025-07-22,simulation_no_cap_or_floor,388.57,RTO,published regional benchmark,auction26,"PDF p. 20, final column"
+METED,2026/27,2026-06-01,2027-06-01,2025-07-22,simulation_no_cap_or_floor,388.57,RTO,published regional benchmark,auction26,"PDF p. 20, final column"
+PECO,2026/27,2026-06-01,2027-06-01,2025-07-22,simulation_no_cap_or_floor,388.57,RTO,published regional benchmark,auction26,"PDF p. 20, final column"
+PSEG,2026/27,2026-06-01,2027-06-01,2025-07-22,simulation_no_cap_or_floor,388.57,PSEG,named price area,auction26,"PDF p. 20, final column"
+JCPL,2026/27,2026-06-01,2027-06-01,2025-07-22,simulation_no_cap_or_floor,388.57,JCPL,named price area,auction26,"PDF p. 20, final column"
+DEOK,2026/27,2026-06-01,2027-06-01,2025-07-22,simulation_no_cap_or_floor,388.57,DEOK,named price area,auction26,"PDF p. 20, final column"
+OVEC,2026/27,2026-06-01,2027-06-01,2025-07-22,simulation_no_cap_or_floor,388.57,RTO,published regional benchmark,auction26,"PDF p. 20, final column"
+APS,2026/27,2026-06-01,2027-06-01,2025-07-22,simulation_no_cap_or_floor,388.57,RTO,published regional benchmark,auction26,"PDF p. 20, final column"
+BGE,2026/27,2026-06-01,2027-06-01,2025-07-22,simulation_no_cap_or_floor,388.57,BGE,named price area,auction26,"PDF p. 20, final column"
+AECO,2026/27,2026-06-01,2027-06-01,2025-07-22,simulation_no_cap_or_floor,388.57,RTO,published regional benchmark,auction26,"PDF p. 20, final column"
+EKPC,2026/27,2026-06-01,2027-06-01,2025-07-22,simulation_no_cap_or_floor,388.57,RTO,published regional benchmark,auction26,"PDF p. 20, final column"
+DOM,2026/27,2026-06-01,2027-06-01,2025-07-22,simulation_no_cap_or_floor,388.57,DOM,named price area,auction26,"PDF p. 20, final column"
+PEPCO,2026/27,2026-06-01,2027-06-01,2025-07-22,simulation_no_cap_or_floor,388.57,PEPCO,named price area,auction26,"PDF p. 20, final column"
+DPL,2026/27,2026-06-01,2027-06-01,2025-07-22,simulation_no_cap_or_floor,388.57,RTO,published regional benchmark,auction26,"PDF p. 20, final column"
+COMED,2027/28,2027-06-01,2028-06-01,2025-12-17,auction_result,333.44,COMED,named price area,auction27,"PDF pp. 9, 10"
+ATSI,2027/28,2027-06-01,2028-06-01,2025-12-17,auction_result,333.44,ATSI,named price area,auction27,"PDF pp. 9, 10"
+PENELEC,2027/28,2027-06-01,2028-06-01,2025-12-17,auction_result,333.44,RTO,published regional benchmark,auction27,"PDF pp. 9, 10"
+PPL,2027/28,2027-06-01,2028-06-01,2025-12-17,auction_result,333.44,PPL,named price area,auction27,"PDF pp. 9, 10"
+RECO,2027/28,2027-06-01,2028-06-01,2025-12-17,auction_result,333.44,RTO,published regional benchmark,auction27,"PDF pp. 9, 10"
+DAY,2027/28,2027-06-01,2028-06-01,2025-12-17,auction_result,333.44,DAY,named price area,auction27,"PDF pp. 9, 10"
+AEP,2027/28,2027-06-01,2028-06-01,2025-12-17,auction_result,333.44,RTO,published regional benchmark,auction27,"PDF pp. 9, 10"
+DUQ,2027/28,2027-06-01,2028-06-01,2025-12-17,auction_result,333.44,RTO,published regional benchmark,auction27,"PDF pp. 9, 10"
+METED,2027/28,2027-06-01,2028-06-01,2025-12-17,auction_result,333.44,RTO,published regional benchmark,auction27,"PDF pp. 9, 10"
+PECO,2027/28,2027-06-01,2028-06-01,2025-12-17,auction_result,333.44,RTO,published regional benchmark,auction27,"PDF pp. 9, 10"
+PSEG,2027/28,2027-06-01,2028-06-01,2025-12-17,auction_result,333.44,PSEG,named price area,auction27,"PDF pp. 9, 10"
+JCPL,2027/28,2027-06-01,2028-06-01,2025-12-17,auction_result,333.44,JCPL,named price area,auction27,"PDF pp. 9, 10"
+DEOK,2027/28,2027-06-01,2028-06-01,2025-12-17,auction_result,333.44,DEOK,named price area,auction27,"PDF pp. 9, 10"
+OVEC,2027/28,2027-06-01,2028-06-01,2025-12-17,auction_result,333.44,RTO,published regional benchmark,auction27,"PDF pp. 9, 10"
+APS,2027/28,2027-06-01,2028-06-01,2025-12-17,auction_result,333.44,RTO,published regional benchmark,auction27,"PDF pp. 9, 10"
+BGE,2027/28,2027-06-01,2028-06-01,2025-12-17,auction_result,333.44,BGE,named price area,auction27,"PDF pp. 9, 10"
+AECO,2027/28,2027-06-01,2028-06-01,2025-12-17,auction_result,333.44,RTO,published regional benchmark,auction27,"PDF pp. 9, 10"
+EKPC,2027/28,2027-06-01,2028-06-01,2025-12-17,auction_result,333.44,RTO,published regional benchmark,auction27,"PDF pp. 9, 10"
+DOM,2027/28,2027-06-01,2028-06-01,2025-12-17,auction_result,333.44,DOM,named price area,auction27,"PDF pp. 9, 10"
+PEPCO,2027/28,2027-06-01,2028-06-01,2025-12-17,auction_result,333.44,PEPCO,named price area,auction27,"PDF pp. 9, 10"
+DPL,2027/28,2027-06-01,2028-06-01,2025-12-17,auction_result,333.44,RTO,published regional benchmark,auction27,"PDF pp. 9, 10"
+COMED,2027/28,2027-06-01,2028-06-01,2025-12-17,simulation_no_cap_or_floor,529.80,COMED,named price area,auction27,"PDF p. 20, final column"
+ATSI,2027/28,2027-06-01,2028-06-01,2025-12-17,simulation_no_cap_or_floor,529.80,ATSI,named price area,auction27,"PDF p. 20, final column"
+PENELEC,2027/28,2027-06-01,2028-06-01,2025-12-17,simulation_no_cap_or_floor,529.80,RTO,published regional benchmark,auction27,"PDF p. 20, final column"
+PPL,2027/28,2027-06-01,2028-06-01,2025-12-17,simulation_no_cap_or_floor,529.80,PPL,named price area,auction27,"PDF p. 20, final column"
+RECO,2027/28,2027-06-01,2028-06-01,2025-12-17,simulation_no_cap_or_floor,529.80,RTO,published regional benchmark,auction27,"PDF p. 20, final column"
+DAY,2027/28,2027-06-01,2028-06-01,2025-12-17,simulation_no_cap_or_floor,529.80,DAY,named price area,auction27,"PDF p. 20, final column"
+AEP,2027/28,2027-06-01,2028-06-01,2025-12-17,simulation_no_cap_or_floor,529.80,RTO,published regional benchmark,auction27,"PDF p. 20, final column"
+DUQ,2027/28,2027-06-01,2028-06-01,2025-12-17,simulation_no_cap_or_floor,529.80,RTO,published regional benchmark,auction27,"PDF p. 20, final column"
+METED,2027/28,2027-06-01,2028-06-01,2025-12-17,simulation_no_cap_or_floor,529.80,RTO,published regional benchmark,auction27,"PDF p. 20, final column"
+PECO,2027/28,2027-06-01,2028-06-01,2025-12-17,simulation_no_cap_or_floor,529.80,RTO,published regional benchmark,auction27,"PDF p. 20, final column"
+PSEG,2027/28,2027-06-01,2028-06-01,2025-12-17,simulation_no_cap_or_floor,529.80,PSEG,named price area,auction27,"PDF p. 20, final column"
+JCPL,2027/28,2027-06-01,2028-06-01,2025-12-17,simulation_no_cap_or_floor,529.80,JCPL,named price area,auction27,"PDF p. 20, final column"
+DEOK,2027/28,2027-06-01,2028-06-01,2025-12-17,simulation_no_cap_or_floor,529.80,DEOK,named price area,auction27,"PDF p. 20, final column"
+OVEC,2027/28,2027-06-01,2028-06-01,2025-12-17,simulation_no_cap_or_floor,529.80,RTO,published regional benchmark,auction27,"PDF p. 20, final column"
+APS,2027/28,2027-06-01,2028-06-01,2025-12-17,simulation_no_cap_or_floor,529.80,RTO,published regional benchmark,auction27,"PDF p. 20, final column"
+BGE,2027/28,2027-06-01,2028-06-01,2025-12-17,simulation_no_cap_or_floor,529.80,BGE,named price area,auction27,"PDF p. 20, final column"
+AECO,2027/28,2027-06-01,2028-06-01,2025-12-17,simulation_no_cap_or_floor,529.80,RTO,published regional benchmark,auction27,"PDF p. 20, final column"
+EKPC,2027/28,2027-06-01,2028-06-01,2025-12-17,simulation_no_cap_or_floor,529.80,RTO,published regional benchmark,auction27,"PDF p. 20, final column"
+DOM,2027/28,2027-06-01,2028-06-01,2025-12-17,simulation_no_cap_or_floor,542.83,DOM,named price area,auction27,"PDF p. 20, final column"
+PEPCO,2027/28,2027-06-01,2028-06-01,2025-12-17,simulation_no_cap_or_floor,529.80,PEPCO,named price area,auction27,"PDF p. 20, final column"
+DPL,2027/28,2027-06-01,2028-06-01,2025-12-17,simulation_no_cap_or_floor,529.80,RTO,published regional benchmark,auction27,"PDF p. 20, final column"
+COMED,2028/29,2028-06-01,2029-06-01,2026-07-14,auction_result,325.00,COMED,named price area,auction28,PDF p. 10
+ATSI,2028/29,2028-06-01,2029-06-01,2026-07-14,auction_result,325.00,ATSI,named price area,auction28,PDF p. 10
+PENELEC,2028/29,2028-06-01,2029-06-01,2026-07-14,auction_result,325.00,RTO,published regional benchmark,auction28,PDF p. 10
+PPL,2028/29,2028-06-01,2029-06-01,2026-07-14,auction_result,325.00,PPL,named price area,auction28,PDF p. 10
+RECO,2028/29,2028-06-01,2029-06-01,2026-07-14,auction_result,325.00,RTO,published regional benchmark,auction28,PDF p. 10
+DAY,2028/29,2028-06-01,2029-06-01,2026-07-14,auction_result,325.00,DAY,named price area,auction28,PDF p. 10
+AEP,2028/29,2028-06-01,2029-06-01,2026-07-14,auction_result,325.00,RTO,published regional benchmark,auction28,PDF p. 10
+DUQ,2028/29,2028-06-01,2029-06-01,2026-07-14,auction_result,325.00,RTO,published regional benchmark,auction28,PDF p. 10
+METED,2028/29,2028-06-01,2029-06-01,2026-07-14,auction_result,325.00,RTO,published regional benchmark,auction28,PDF p. 10
+PECO,2028/29,2028-06-01,2029-06-01,2026-07-14,auction_result,325.00,RTO,published regional benchmark,auction28,PDF p. 10
+PSEG,2028/29,2028-06-01,2029-06-01,2026-07-14,auction_result,325.00,PSEG,named price area,auction28,PDF p. 10
+JCPL,2028/29,2028-06-01,2029-06-01,2026-07-14,auction_result,325.00,JCPL,named price area,auction28,PDF p. 10
+DEOK,2028/29,2028-06-01,2029-06-01,2026-07-14,auction_result,325.00,DEOK,named price area,auction28,PDF p. 10
+OVEC,2028/29,2028-06-01,2029-06-01,2026-07-14,auction_result,325.00,RTO,published regional benchmark,auction28,PDF p. 10
+APS,2028/29,2028-06-01,2029-06-01,2026-07-14,auction_result,325.00,RTO,published regional benchmark,auction28,PDF p. 10
+BGE,2028/29,2028-06-01,2029-06-01,2026-07-14,auction_result,325.00,BGE,named price area,auction28,PDF p. 10
+AECO,2028/29,2028-06-01,2029-06-01,2026-07-14,auction_result,325.00,RTO,published regional benchmark,auction28,PDF p. 10
+EKPC,2028/29,2028-06-01,2029-06-01,2026-07-14,auction_result,325.00,RTO,published regional benchmark,auction28,PDF p. 10
+DOM,2028/29,2028-06-01,2029-06-01,2026-07-14,auction_result,325.00,DOM,named price area,auction28,PDF p. 10
+PEPCO,2028/29,2028-06-01,2029-06-01,2026-07-14,auction_result,325.00,PEPCO,named price area,auction28,PDF p. 10
+DPL,2028/29,2028-06-01,2029-06-01,2026-07-14,auction_result,325.00,RTO,published regional benchmark,auction28,PDF p. 10
+COMED,2028/29,2028-06-01,2029-06-01,2026-07-14,simulation_no_cap_or_floor,776.69,COMED,named price area,auction28,"PDF p. 20, Appendix Table 2"
+ATSI,2028/29,2028-06-01,2029-06-01,2026-07-14,simulation_no_cap_or_floor,554.72,RTO,published regional benchmark,auction28,"PDF p. 20, Appendix Table 2"
+PENELEC,2028/29,2028-06-01,2029-06-01,2026-07-14,simulation_no_cap_or_floor,554.72,RTO,published regional benchmark,auction28,"PDF p. 20, Appendix Table 2"
+PPL,2028/29,2028-06-01,2029-06-01,2026-07-14,simulation_no_cap_or_floor,554.72,RTO,published regional benchmark,auction28,"PDF p. 20, Appendix Table 2"
+RECO,2028/29,2028-06-01,2029-06-01,2026-07-14,simulation_no_cap_or_floor,554.72,RTO,published regional benchmark,auction28,"PDF p. 20, Appendix Table 2"
+DAY,2028/29,2028-06-01,2029-06-01,2026-07-14,simulation_no_cap_or_floor,554.72,RTO,published regional benchmark,auction28,"PDF p. 20, Appendix Table 2"
+AEP,2028/29,2028-06-01,2029-06-01,2026-07-14,simulation_no_cap_or_floor,554.72,RTO,published regional benchmark,auction28,"PDF p. 20, Appendix Table 2"
+DUQ,2028/29,2028-06-01,2029-06-01,2026-07-14,simulation_no_cap_or_floor,554.72,RTO,published regional benchmark,auction28,"PDF p. 20, Appendix Table 2"
+METED,2028/29,2028-06-01,2029-06-01,2026-07-14,simulation_no_cap_or_floor,554.72,RTO,published regional benchmark,auction28,"PDF p. 20, Appendix Table 2"
+PECO,2028/29,2028-06-01,2029-06-01,2026-07-14,simulation_no_cap_or_floor,554.72,RTO,published regional benchmark,auction28,"PDF p. 20, Appendix Table 2"
+PSEG,2028/29,2028-06-01,2029-06-01,2026-07-14,simulation_no_cap_or_floor,554.72,RTO,published regional benchmark,auction28,"PDF p. 20, Appendix Table 2"
+JCPL,2028/29,2028-06-01,2029-06-01,2026-07-14,simulation_no_cap_or_floor,554.72,RTO,published regional benchmark,auction28,"PDF p. 20, Appendix Table 2"
+DEOK,2028/29,2028-06-01,2029-06-01,2026-07-14,simulation_no_cap_or_floor,554.72,RTO,published regional benchmark,auction28,"PDF p. 20, Appendix Table 2"
+OVEC,2028/29,2028-06-01,2029-06-01,2026-07-14,simulation_no_cap_or_floor,554.72,RTO,published regional benchmark,auction28,"PDF p. 20, Appendix Table 2"
+APS,2028/29,2028-06-01,2029-06-01,2026-07-14,simulation_no_cap_or_floor,554.72,RTO,published regional benchmark,auction28,"PDF p. 20, Appendix Table 2"
+BGE,2028/29,2028-06-01,2029-06-01,2026-07-14,simulation_no_cap_or_floor,554.72,RTO,published regional benchmark,auction28,"PDF p. 20, Appendix Table 2"
+AECO,2028/29,2028-06-01,2029-06-01,2026-07-14,simulation_no_cap_or_floor,554.72,RTO,published regional benchmark,auction28,"PDF p. 20, Appendix Table 2"
+EKPC,2028/29,2028-06-01,2029-06-01,2026-07-14,simulation_no_cap_or_floor,554.72,RTO,published regional benchmark,auction28,"PDF p. 20, Appendix Table 2"
+DOM,2028/29,2028-06-01,2029-06-01,2026-07-14,simulation_no_cap_or_floor,554.72,RTO,published regional benchmark,auction28,"PDF p. 20, Appendix Table 2"
+PEPCO,2028/29,2028-06-01,2029-06-01,2026-07-14,simulation_no_cap_or_floor,554.72,RTO,published regional benchmark,auction28,"PDF p. 20, Appendix Table 2"
+DPL,2028/29,2028-06-01,2029-06-01,2026-07-14,simulation_no_cap_or_floor,554.72,RTO,published regional benchmark,auction28,"PDF p. 20, Appendix Table 2"
